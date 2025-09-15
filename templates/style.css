@@ -1,0 +1,117 @@
+@charset "UTF-8";
+
+/*重設邊距與內距8*/
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+/*整個版面字體與背景設定*/
+body{
+    font-family: 'Arial', sans-serif;
+    background-color: rgb(144, 223, 255);
+}
+
+/*首頁區域*/
+.header {
+    display: flex; /* 橫向排列 */
+    justify-content: space-between; /* 左右對齊 */
+    align-items: center; /* 垂直置中 */
+    background-color: #f89cab; 
+    padding: 10px 20px; /* 內距 */
+}
+
+/* 系統名稱 */
+.system-name {
+    font-size: 20px;
+    font-weight: bold;
+}
+
+/* 帳號欄 */
+.account {
+    display: flex;
+    align-items: center;
+    gap: 10px; /* 帳號名稱與圖示間距 */
+}
+
+/* 圖示 */
+.icon {
+    border: 2px solid #000;
+    border-radius: 50%;
+    padding: 4px;
+}
+
+/* 內文：側邊欄 + 主內容 */
+.container {
+    display: flex;
+    height: calc(100vh - 50px); /* 除去 header 高度 */
+}
+
+/* 側邊欄樣式 */
+.sidebar {
+    width: 170px; /* 固定寬度 */
+    background-color: #fcd595;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    padding: 10px;
+    height: calc(100vh - 50px); /* 確保填滿主畫面 */
+    overflow-y: auto; /* 滾動防爆 */
+}
+
+/* 每個選單區段 */
+.menu-section {
+    margin-bottom: 10px;
+}
+
+/* 選單標題樣式 */
+.menu-title {
+    background-color: #f8c26c;
+    padding: 8px;
+    font-weight: bold;
+    display: flex;
+    justify-content: space-between; /* 文字與箭頭對齊 */
+    align-items: center;
+}
+
+/* 子選單 ul 樣式 */
+.menu-section ul {
+    list-style: none;
+    background-color: #f8c26c;
+}
+
+/* 每個選單項目 */
+.menu-section li {
+    padding: 8px;
+    border-top: 1px solid #fff;
+    cursor: pointer;
+}
+
+/* 滑鼠懸停效果 */
+.menu-section li:hover {
+    background-color: #ffd181;
+}
+
+/* 側邊欄底部按鈕區 */
+.footer {
+    background-color: #f8a37d;
+    padding: 10px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+/* 主顯示區樣式 */
+.main {
+    flex-grow: 1; /* 占滿剩餘空間 */
+    background-color: #c3daff;
+    padding: 20px;
+}
+
+/* 顯示內容的樣式 */
+.content {
+    text-align: center;
+    font-size: 28px;
+    margin-top: 100px;
+}
